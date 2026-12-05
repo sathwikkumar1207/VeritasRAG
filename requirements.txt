@@ -1,0 +1,25 @@
+# Core LangChain & LangGraph orchestration
+langgraph==0.4.10
+langchain==0.3.26
+langchain-core==0.3.86
+langchain-community==0.3.27
+langchain-text-splitters==0.3.8
+
+# Free-tier LLM providers (Google Gemini & OpenRouter via OpenAI-compatible client)
+langchain-google-genai==2.1.6
+langchain-openai==0.3.27
+
+# Lightweight local embeddings & in-memory FAISS vector store
+langchain-huggingface==0.3.1
+sentence-transformers==5.1.2
+faiss-cpu==1.16.1
+
+# Zero-key web search fallback (optional: add tavily-python==0.5.0 if using TAVILY_API_KEY)
+ddgs==9.16.1
+
+# Document loaders & runtime utilities
+pypdf==5.7.0
+beautifulsoup4==4.13.4
+python-dotenv==1.2.1
+pydantic==2.11.7
+streamlit==1.46.1
