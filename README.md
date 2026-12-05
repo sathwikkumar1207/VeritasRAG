@@ -154,3 +154,5 @@ VeritasRAG/
 | `CHUNK_SIZE` / `CHUNK_OVERLAP` | `500` / `100` | Text splitter window and overlap |
 | `DEFAULT_TOP_K` | `4` | Default chunks retrieved from FAISS |
 | `RELEVANCE_THRESHOLD` | `0.5` | Minimum relevant chunk ratio to skip web fallback |
+
+##DEPLOY LINK :https://veritasrag-7jfbbsubhjywl66wjnc9vn.streamlit.app/
